@@ -1,0 +1,29 @@
+CONTROLES DE SEGURIDAD APLICADOS
+Sistema de Gestión de Nómina — ISO/IEC 27001:2022
+
+A.5 — Políticas de seguridad  
+    Se establece la política de seguridad documentada en ISO27001.docx.
+
+A.6 — Organización de la seguridad  
+    Roles definidos: Administrador, Empleado, Desarrollador.
+
+A.9 — Control de acceso  
+    Autenticación mediante usuario y contraseña.  
+    Validación de rol para acceso a funciones críticas.
+
+A.10 — Cifrado  
+    Contraseñas cifradas con bcrypt.  
+    Comunicación segura de datos en formularios.
+
+A.12 — Seguridad operativa  
+    Copias de seguridad semanales.  
+    Sesiones limitadas a 30 minutos.  
+    Generación temporal de PDFs.
+
+A.13 — Seguridad en las comunicaciones  
+    Datos confidenciales no se envían por URL.  
+    Formularios validados antes del envío.
+
+A.18 — Cumplimiento legal  
+    Aviso de privacidad visible en login y registro.  
+    Manejo ético de información personal.

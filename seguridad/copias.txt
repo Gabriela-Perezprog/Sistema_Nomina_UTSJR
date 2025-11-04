@@ -1,0 +1,22 @@
+PROCEDIMIENTO DE COPIAS DE SEGURIDAD
+Sistema de Gestión de Nómina
+
+1. OBJETIVO  
+Garantizar la disponibilidad de la información en caso de pérdida o daño de datos.
+
+2. FRECUENCIA  
+- Copias de seguridad automáticas semanales.  
+- Copias manuales por el administrador antes de actualizaciones.
+
+3. RESPONSABLE  
+El administrador del sistema.
+
+4. MÉTODO  
+- Exportación de datos en formato JSON mediante la ruta `/backup`.  
+- Almacenamiento en disco local y en unidad externa segura.
+
+5. CONSERVACIÓN  
+Las copias se conservan durante 3 meses y luego se eliminan.
+
+6. PRUEBAS  
+Las restauraciones se prueban cada trimestre para asegurar la integridad de los datos.

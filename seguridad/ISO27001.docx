@@ -1,0 +1,32 @@
+POLÍTICA DE SEGURIDAD DE LA INFORMACIÓN  
+Sistema de Gestión de Nómina  
+Versión: 1.0 | Fecha: Octubre 2025
+
+1. OBJETIVO  
+Garantizar la confidencialidad, integridad y disponibilidad de la información tratada en el Sistema de Gestión de Nómina, de acuerdo con la norma ISO/IEC 27001:2022.
+
+2. ALCANCE  
+Esta política aplica a todos los usuarios, administradores y colaboradores que tengan acceso al sistema, incluyendo los datos personales de empleados, salarios, deducciones e información de la empresa.
+
+3. PRINCIPIOS DE SEGURIDAD  
+- Confidencialidad: Solo el personal autorizado puede acceder a la información.  
+- Integridad: Los datos no deben ser modificados sin autorización.  
+- Disponibilidad: La información debe estar disponible cuando se requiera.  
+
+4. ROLES Y RESPONSABILIDADES  
+- **Administrador:** Gestiona usuarios, copias de seguridad y seguridad general.  
+- **Empleado:** Solo accede a su información personal y recibos.  
+- **Desarrollador:** Mantiene la seguridad técnica del código y sesiones.  
+
+5. MEDIDAS TÉCNICAS  
+- Control de acceso por roles.  
+- Contraseñas cifradas con algoritmos seguros.  
+- Sesiones protegidas con `express-session`.  
+- Generación de PDFs sin almacenamiento en servidor.  
+- Copias de respaldo semanales.
+
+6. COMPROMISO  
+Todo usuario del sistema se compromete a cumplir esta política y reportar cualquier incidente de seguridad al responsable del proyecto.
+
+AUTORIZA:  
+Dirección de TI — Universidad Tecnológica de San Juan del Río  

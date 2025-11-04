@@ -1,0 +1,21 @@
+AVISO DE PRIVACIDAD  
+Sistema de Gestión de Nómina — ISO/IEC 27001:2022
+
+1. RESPONSABLE  
+El Sistema de Gestión de Nómina es responsable del tratamiento de los datos personales de empleados registrados.
+
+2. FINALIDAD  
+Los datos personales se utilizan únicamente para la gestión de sueldos, deducciones, reportes y recibos de nómina.
+
+3. DATOS QUE SE RECABAN  
+Nombre, puesto, salario, deducciones, departamento y rol de usuario.
+
+4. SEGURIDAD DE LA INFORMACIÓN  
+La información se protege mediante cifrado, control de accesos y sesiones seguras.  
+Los archivos PDF se generan temporalmente sin almacenamiento en el servidor.
+
+5. DERECHOS DEL TITULAR  
+El usuario puede solicitar la modificación o eliminación de sus datos, conforme a las políticas internas.
+
+6. CONTACTO  
+Para dudas o aclaraciones sobre el manejo de datos personales, comuníquese con el responsable del sistema.
